@@ -18,5 +18,3 @@ Information Technology Student
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/Thanishka_S?theme=dark&font=Marcellus&ext=contest)](https://leetcode.com/u/Thanishka_S/)
 [![thanishka-21's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=thanishka-21&line=52f84f&point=ffffff&bg_color=030203&color=ffffff&area=true&hide_border=true)](https://github.com/thanishka-21/github-readme-activity-graph)
-
-
