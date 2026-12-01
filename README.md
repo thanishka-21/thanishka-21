@@ -1,16 +1,29 @@
-## Hi there 👋
+## Hi there 👋 It's me Thanishka
 
-<!--
-**thanishka-21/thanishka-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Technology Student
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
+- 🌱 I’m currently learning DSA
+- 👯 I’m looking to collaborate on ML/AI
 - 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about Tech
+- 📫 How to reach me 
+       Linkedin -> www.linkedin.com/in/thanishka-sureshrajan-05245a3a8
+- 😄 Pronouns: her
+
+### I code in 
+<img src="https://img.icons8.com/color/48/python.png" height="50" width="50"/>
+<img src="https://img.icons8.com/color/48/c-programming.png" height="50" width="50"/>
+<img src="https://img.icons8.com/color/48/java-coffee-cup-logo.png" height="50" width="50"/>
+<img src="https://img.icons8.com/color/48/mysql-logo.png" height="50" width="50"/>
+
+### I work in
+<img src="https://img.icons8.com/color/48/visual-studio-code-2019.png" height="50" width="50"/>
+<img src="https://img.icons8.com/color/48/git.png" height="50" width="50"/>
+<img src="https://img.icons8.com/ios-glyphs/48/github.png" height="50" width="50"/>
+<img src="https://img.icons8.com/color/48/eclipse.png" height="50" width="50"/>
+<img src="https://img.icons8.com/color/48/notion.png" height="50" width="50"/>
+
+
+
+
+
